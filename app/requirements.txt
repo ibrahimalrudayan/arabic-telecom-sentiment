@@ -1,6 +1,9 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch
-transformers
+torch==2.14.1
+transformers==5.24.1
+tokenizers==0.23.3
+huggingface_hub==1.33.0
 scikit-learn==1.6.1
+numpy==2.4.6
 joblib
 streamlit
